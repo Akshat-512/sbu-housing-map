@@ -1,0 +1,1 @@
+ALTER TABLE `listings` ADD `status_note` text DEFAULT '' NOT NULL;

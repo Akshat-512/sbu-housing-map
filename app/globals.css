@@ -1,0 +1,74 @@
+@import "leaflet/dist/leaflet.css";
+@import "tailwindcss";
+
+:root {
+  --background: #f4f4f5;
+  --foreground: #18181b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #047857;
+  outline-offset: 2px;
+}
+
+.leaflet-container {
+  font-family: inherit;
+}
+
+.sbu-map-marker {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border: 3px solid #ffffff;
+  border-radius: 999px 999px 999px 0;
+  background: #047857;
+  box-shadow: 0 10px 18px rgb(24 24 27 / 0.25);
+  transform: rotate(-45deg);
+}
+
+.sbu-map-marker::after {
+  position: absolute;
+  inset: 7px;
+  border-radius: 999px;
+  background: #ffffff;
+  content: "";
+}
+
+.sbu-map-marker.is-active {
+  background: #f59e0b;
+  border-color: #18181b;
+}
+
+.sbu-map-marker.is-preview {
+  width: 32px;
+  height: 32px;
+  background: #2563eb;
+  border-color: #ffffff;
+  box-shadow:
+    0 0 0 4px rgb(37 99 235 / 0.22),
+    0 12px 22px rgb(24 24 27 / 0.3);
+}

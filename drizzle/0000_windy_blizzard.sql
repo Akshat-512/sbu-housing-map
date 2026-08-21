@@ -1,0 +1,36 @@
+CREATE TABLE `listings` (
+	`id` text PRIMARY KEY NOT NULL,
+	`source_url` text NOT NULL,
+	`source_group` text DEFAULT '' NOT NULL,
+	`raw_text` text NOT NULL,
+	`title` text NOT NULL,
+	`address` text DEFAULT '' NOT NULL,
+	`city` text DEFAULT '' NOT NULL,
+	`location_query` text DEFAULT '' NOT NULL,
+	`lat` real,
+	`lng` real,
+	`geocode_label` text DEFAULT '' NOT NULL,
+	`geocode_confidence` integer DEFAULT 0 NOT NULL,
+	`rent_monthly` integer,
+	`beds` real,
+	`baths` real,
+	`sqft` integer,
+	`max_flatmates` integer,
+	`current_occupants` integer,
+	`partially_occupied` integer DEFAULT false NOT NULL,
+	`available_date` text DEFAULT '' NOT NULL,
+	`lease_term` text DEFAULT '' NOT NULL,
+	`utilities` text DEFAULT '' NOT NULL,
+	`parking` text DEFAULT '' NOT NULL,
+	`pets` text DEFAULT '' NOT NULL,
+	`furnished` text DEFAULT '' NOT NULL,
+	`contact` text DEFAULT '' NOT NULL,
+	`notes` text DEFAULT '' NOT NULL,
+	`confidence` integer DEFAULT 0 NOT NULL,
+	`status` text DEFAULT 'needs_review' NOT NULL,
+	`created_at` text DEFAULT CURRENT_TIMESTAMP NOT NULL,
+	`updated_at` text DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
+--> statement-breakpoint
+CREATE INDEX `listings_status_idx` ON `listings` (`status`);--> statement-breakpoint
+CREATE INDEX `listings_created_at_idx` ON `listings` (`created_at`);
