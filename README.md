@@ -3,6 +3,16 @@
 A private Stony Brook-area housing tracker for collecting Facebook posts and
 manual property leads on an interactive map.
 
+## Preview
+
+![Desktop map with seven listings near Stony Brook, a selected room, and a Facebook post ready to import](docs/screenshots/desktop.png)
+
+| Browse the map | Review a listing | Import a Facebook post |
+| --- | --- | --- |
+| ![Mobile map zooming between a studio and a room near campus](docs/screenshots/mobile-map.gif) | ![Mobile listing details with rent, room counts, and directions to SBU](docs/screenshots/mobile-details.png) | ![Mobile import form with a sample housing post ready for extraction](docs/screenshots/mobile-import.png) |
+
+The previews use fictional listings. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 ## What It Does
 
 - Add properties manually or paste a Facebook post URL, group name, and post text.
